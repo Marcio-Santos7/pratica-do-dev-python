@@ -26,5 +26,6 @@ elif(operacao == "*"):
 elif(operacao == "/"):
     divisão = num1 / num2
     print(f'O resultado da divisão é: {divisão}')
-
+else:
+    print("Operação inválida!")
 
